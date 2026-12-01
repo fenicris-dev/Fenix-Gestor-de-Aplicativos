@@ -1,16 +1,16 @@
-Fênix | Gestor de Aplicativos v2.2 (Livro das Regras Fênix v5.2) — antes chamado Fênix | Inventário
-Versão de volta: v2.1 (versoes/fenix-gestor-de-aplicativos-v2.1-antes-do-novo-nome.html)
+Fênix | Gestor de Aplicativos v2.3 (Livro das Regras Fênix v5.2) — antes chamado Fênix | Inventário
+Versão de volta: v2.2 (versoes/fenix-gestor-de-aplicativos-v2.2.html)
 
 RAIZ (vai para o repositório / GitHub Pages)
   index.html ........ o app (cópia idêntica da versão numerada, com a versão no rodapé)
   manifest.json ..... instalação do PWA
-  sw.js ............. service worker (cache fenix-inventario-2.2)
+  sw.js ............. service worker (cache fenix-inventario-2.3)
   LEIAME.txt ........ este arquivo
 
-icone/   icon-192.png, icon-512.png (ícones do PWA) e fenix-gestor-de-aplicativos-qr-code.png (QR code para instalar)
-manual/  fenix-gestor-de-aplicativos-manual-v2.2.md e .pdf (manual do usuário)
+icone/   ícone oficial do app: icon-192.png, icon-512.png, icon-maskable-512.png (PWA), fenix-gestor-de-aplicativos-icone-original.png (arte original, 1254 px) e fenix-gestor-de-aplicativos-qr-code.png (QR code para instalar)
+manual/  fenix-gestor-de-aplicativos-manual-v2.3.md e .pdf (manual do usuário)
 versoes/ SÓ controle interno (nunca vai para a raiz do repositório):
-         fenix-gestor-de-aplicativos-v2.2.html (cópia com a versão no nome) e a versão anterior (v2.1)
+         fenix-gestor-de-aplicativos-v2.3.html (cópia com a versão no nome) e a versão anterior (v2.2)
 regras/  firestore.rules (bloco [v6.0 Inventário] já entregue na v2.0; sem mudança nesta versão). Siga o checklist da regra 46.
 
 O QUE NÃO MUDOU DE PROPÓSITO (para não perder dados nem quebrar o app)
