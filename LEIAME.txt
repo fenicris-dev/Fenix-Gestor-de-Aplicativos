@@ -1,0 +1,18 @@
+FÊNIX | GARAGEM — v1.2 (08/12/2026)
+Aplicativo pessoal de controle de veículos por placa.
+
+COMO PUBLICAR
+1. Crie o repositório do app no GitHub (ex.: Fenix-Garagem) e suba o conteúdo desta pasta, mantendo a estrutura.
+2. Ative o GitHub Pages. No celular, abra o endereço e use "Adicionar à tela inicial".
+
+ESTRUTURA (regra 78 do Livro das Regras)
+index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
+Icon/      -> ícones do app (oficial do Garagem)
+MD/        -> manual em Markdown
+DOC/       -> manual em PDF
+versoes/   -> cópia com a versão no nome (fenix-garagem-v1.2.html), só histórico
+
+DADOS
+Nesta versão os dados ficam só neste aparelho (IndexedDB). Use Mais > Ajustes > Exportar backup com frequência.
+
+VERSÃO DE VOLTA: versoes/ guarda as versões anteriores (v1.0 e v1.1 já entregues).
