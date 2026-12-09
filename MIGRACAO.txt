@@ -1,0 +1,23 @@
+MIGRAÇÃO DO ENDEREÇO — Fênix | Gestor de Aplicativos
+De:   https://fenicris-dev.github.io/Fenix-Inventario/
+Para: https://fenicris-dev.github.io/Fenix-Gestor-de-Aplicativos/
+
+IMPORTANTE: seus dados NÃO se perdem. Ficam no Firebase (por conta Google) e a chave do app não mudou. O que muda é o endereço da página.
+
+PASSO A PASSO
+1) ANTES de tudo: no app atual, Mais > Fazer cópia agora (backup JSON). Guarde o arquivo.
+2) No GitHub, crie o repositório novo: Fenix-Gestor-de-Aplicativos (público).
+3) Suba o CONTEÚDO da raiz desta entrega: index.html, manifest.json, sw.js, LEIAME.txt e as pastas icone/, manual/, versoes/.
+   Todo de uma vez: no repositório vazio, botão "uploading an existing file", arraste os arquivos e as pastas juntos (o GitHub mantém as pastas) e clique em Commit.
+   Não suba as pastas regras/, core/ e redirecionamento-repo-antigo/ para este repositório (são de controle).
+4) Settings > Pages > Source: "Deploy from a branch", branch main, pasta / (root). Espere 1 a 2 minutos.
+5) Abra o endereço novo e entre com sua conta Google. Seus apps aparecem pela sincronia. Se algo faltar, Mais > Importar e use o backup do passo 1.
+6) Repositório ANTIGO (Fenix-Inventario): substitua o index.html pelo de redirecionamento-repo-antigo/index.html e adicione também o 404.html. Quem abrir o endereço velho é levado ao novo em 5 segundos. NÃO apague nem renomeie o repositório antigo (se renomear, o endereço velho deixa de existir e dá erro 404).
+7) Quem instalou o app na tela inicial: remova o ícone antigo e instale de novo pelo endereço novo (um PWA instalado fica preso ao endereço de origem).
+8) QR code: use icone/fenix-gestor-de-aplicativos-qr-code.png (já aponta para o endereço novo).
+9) Firebase: em Authentication > Settings > Authorized domains, o domínio fenicris-dev.github.io já vale para os dois endereços; não precisa mudar.
+
+PUBLICAR NA ORDEM (para as contas na nuvem funcionarem)
+ a) core/fenix-core.js (v6.8) vai para o repositório Fenix-Core, substituindo o fenix-core.js atual (mantenha o nome fixo).
+ b) regras/firestore.rules: cole no console do Firebase (Firestore > Regras) e publique. Teste antes no Playground (ver LEIAME).
+ c) só depois publique o app novo. Sem a (a), o app funciona, mas as contas ficam só no aparelho e a tela avisa isso.
