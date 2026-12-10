@@ -1,18 +1,25 @@
-FÊNIX | GARAGEM — v1.2 (08/12/2026)
-Aplicativo pessoal de controle de veículos por placa.
+Fênix | Gestor de Aplicativos v2.5 (Livro das Regras Fênix v5.2)
+Versão de volta: v2.4 (versoes/fenix-gestor-de-aplicativos-v2.4.html)
 
-COMO PUBLICAR
-1. Crie o repositório do app no GitHub (ex.: Fenix-Garagem) e suba o conteúdo desta pasta, mantendo a estrutura.
-2. Ative o GitHub Pages. No celular, abra o endereço e use "Adicionar à tela inicial".
+RAIZ (vai para o repositório / GitHub Pages)
+  index.html ........ o app (cópia idêntica da versão numerada)
+  manifest.json ..... instalação do PWA
+  sw.js ............. service worker (cache fenix-inventario-2.5)
+  LEIAME.txt ........ este arquivo
 
-ESTRUTURA (regra 78 do Livro das Regras)
-index.html, manifest.json, sw.js, LEIAME.txt  -> raiz
-Icon/      -> ícones do app (oficial do Garagem)
-MD/        -> manual em Markdown
-DOC/       -> manual em PDF
-versoes/   -> cópia com a versão no nome (fenix-garagem-v1.2.html), só histórico
+icone/   icon-192, icon-512, icon-maskable-512, original e QR code (já com o endereço novo)
+manual/  manual v2.5 em .md e .pdf
+versoes/ SÓ controle interno: v2.5 e v2.4
+regras/  firestore.rules (v15: acrescenta a remoção de registros órfãos em inventario_contas). Siga o checklist da regra 46 e teste no Playground.
+core/    fenix-core.js v6.8 (acrescenta criarModuloContasInventario; sem mudança no que já existia)
+redirecionamento-repo-antigo/  index.html e 404.html para o repositório velho
+MIGRACAO.txt  passo a passo da troca de endereço e ordem de publicação
 
-DADOS
-Nesta versão os dados ficam só neste aparelho (IndexedDB). Use Mais > Ajustes > Exportar backup com frequência.
+NOVIDADES v2.5: contas na nuvem; administradoras com nome/e-mail/WhatsApp; Top 5 por período; cor por família; ficha da solução desatualizada ao trocar o código; splash de até 1,2 s; imagens do manual mais leves; endereço novo.
 
-VERSÃO DE VOLTA: versoes/ guarda as versões anteriores (v1.0 e v1.1 já entregues).
+TESTE NO PLAYGROUND DAS REGRAS (antes de publicar)
+  1) criar adm__novo@x.com com tipo admin, por = seu e-mail, logado como trampodofenix@gmail.com: deve PERMITIR;
+  2) a mesma criação logado como e-mail comum: deve NEGAR;
+  3) apagar um registro cujo "por" é você: PERMITIR; de outra administradora ainda ativa: NEGAR.
+
+NÃO MUDOU DE PROPÓSITO: APP_ID fenix-inventario (chave de dados, sincronia e coleção inventario_contas).
